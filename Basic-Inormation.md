@@ -24,6 +24,6 @@ For large transfer files ( > 1 GByte) please use Globus Connect through the tran
 ## Mounting file systems via sshfs
 Please use this option only if  needed. Different file systems can be mounted to your local desktop or workstation using libfuse/sshfs. Make sure you install the proper version according to your local OS (Mac, Windows, or Linux). Here is an example to mount “scratch” on a Mac desktop:
 
-`my-mac. mkdir MYMountPoint
+`my-mac. mkdir MYMountPoint  
 my-mac> sshfs -p 22 userid@dtn2.marcc.jhu.edu:/scratch/users/userid ~/MYMountPoint -oauto_cache,reconnect,defer_permissions,noappledouble,negative_vncache,volname=myVolname`
 
